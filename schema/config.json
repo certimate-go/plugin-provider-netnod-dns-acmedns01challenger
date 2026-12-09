@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "netnod-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.netnod-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

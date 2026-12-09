@@ -1,0 +1,6 @@
+{
+  "plugin.netnod-dns.name": "Netnod",
+  "plugin.netnod-dns.description": "通过 Netnod 完成 ACME DNS-01 验证。",
+  "plugin.netnod-dns.access.token": "令牌",
+  "plugin.netnod-dns.config.httpTimeout": "HTTP 超时"
+}

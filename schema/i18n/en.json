@@ -1,0 +1,6 @@
+{
+  "plugin.netnod-dns.name": "Netnod",
+  "plugin.netnod-dns.description": "ACME DNS-01 via Netnod.",
+  "plugin.netnod-dns.access.token": "API token",
+  "plugin.netnod-dns.config.httpTimeout": "API request timeout in seconds"
+}

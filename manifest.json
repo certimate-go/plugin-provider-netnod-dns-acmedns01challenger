@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "netnod-dns",
+  "access_provider_type": "netnod-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "netnod-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.netnod-dns.name",
+  "description": "ACME DNS-01 via Netnod."
+}
